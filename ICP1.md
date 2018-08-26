@@ -34,6 +34,13 @@ This image shows the output html page
 
 ![](https://github.com/kiranrao139/web-programming/blob/master/icp1/documentation/task1%20output.png)
 
+
+### Task : 2
+
+The notification icon and an image is added at the top right of the navigation bar in the google page and the recently opened tabs were also added below the search bar as shown below.
+
+![](https://github.com/kiranrao139/web-programming/blob/master/icp1/documentation/task2%20output.png)
+
 ### Task : 3
 
 **Output of tic tac toe gameboard using css elements**
