@@ -5,10 +5,6 @@
 
 **ClassId : 3**
 
-**Technical partner : Srinivas vidiyala**
-
-**ClassId : 29**
-
 Video link : 
 
 ### Task : 1
