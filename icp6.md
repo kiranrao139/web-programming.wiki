@@ -5,7 +5,7 @@
 
 **ClassId : 3**
 
-Video link : https://drive.google.com/open?id=13fwqwAyerSGz--YY5vWglVVkdKmSZdWP
+**Video link :** https://drive.google.com/open?id=13fwqwAyerSGz--YY5vWglVVkdKmSZdWP
 
 
 ### Task : 1
