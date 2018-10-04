@@ -43,6 +43,7 @@ when the user presses any box, for example the first box, first method will be c
 ![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab2/documentation/4.%20ng%20click%20first.PNG)
  
 Following picture shows the logic for the first method.
+
 On each click on tic-tac-toe board, count will be incremented and it checks for the even odd condition. If it is even ‘X’ will be displayed on the board and if it is odd, ‘o’ will be displayed. On the first click, as the count is 1, ‘O’ will be displayed on the board and ‘O’ count will be incremented by 1.
 
 ![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab2/documentation/5.First%20method%20logic.PNG)
