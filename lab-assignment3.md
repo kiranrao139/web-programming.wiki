@@ -56,9 +56,9 @@ We used the twitter API format to get the twitter friendslist and the above auth
  
 Imported the modules required for express.js. We installed the body-parser module and the request module. These are the following commands.
 
-Npm install body-parser
+**Npm install body-parser**
 
-Npm install request
+**Npm install request**
 
 
 If the input fields is empty, it throws the following error.
