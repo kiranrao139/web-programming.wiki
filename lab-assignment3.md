@@ -15,11 +15,16 @@ https://drive.google.com/open?id=1UiUo-MsZzwvaDcYiu1NKu0bjVQcfLb8G
 
 ### Introduction :
 
-We are developing an application to get the friends list of the twitter account using twitter API and the authorization key encoded from the base64encode and visualizing them using D3.js.
+1). We are developing an application to get the friends list of the twitter account using twitter API and the authorization key encoded from the base64encode and visualizing them using D3.js.
+
+2). We developed an android app Containing features like login, signup, and social login.
+
 
 ### Objective :
 
-In the twitter friendslist application, we written the code in angular.js and express.js and visulaizing the application using D3.js. 
+1). In the twitter friendslist application, we written the code in angular.js and express.js and visulaizing the application using D3.js. 
+
+2). In this, we developed android app having signup having user details, Login using registered details , It is having Facebook login.
 
 ### Task 1:
 
@@ -89,5 +94,99 @@ On entering the username of the twitter account in the input field, we get the t
 
 ![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab3/Documentation/14.output.PNG)
  
+
+
+### Task : 2
+
+Created app
+
+![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab3/Documentation/15.FbAppcreation.PNG)
+ 
+Added hash key , Package name to app
+
+![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab3/Documentation/16.Hashkey.PNG)
+ 
+Enabled to public
+
+![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab3/Documentation/17.Enable.PNG)
+
+
+We created our main activity ,we initialised variables.
+
+If user press Signup then onclick will be called and then it navigates to registerActivity
+
+![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab3/Documentation/18.MainActivity.PNG)
+ 
+If we click Fb button then below code will be called
+
+![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab3/Documentation/19.Fb%20Logic.PNG)
+ 
+If user press login then validate method will be called
+
+![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab3/Documentation/20.Validate.PNG)
+ 
+If user presses the register button in signup page, then register method will be called
+
+And data is stored using shared preferences
+
+![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab3/Documentation/21.Register.PNG)
+ 
+When registration is successful then page is navigated to  SucessActivity class
+
+If user presses login button ,then it will be navigated to mainActivity
+
+![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab3/Documentation/22.Sucess.PNG)
+ 
+If the user successfully logined , then Welcome Activity will be called
+
+Displaying user details
+
+![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab3/Documentation/23.LoginedSucessfully.PNG)
+
+Manifest file , We added fb code also
+
+![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab3/Documentation/24.Manifest.PNG)
+ 
+Explaining with UI
+
+When user doesn’t enters username and clicks login
+
+![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab3/Documentation/25.Invalid%20User.png)
+ 
+When no password
+
+![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab3/Documentation/26.invalidpass.png)
+ 
+User clicks Sinup
+
+![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab3/Documentation/27.Signup.png)
+ 
+After that Clicks Register
+
+![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab3/Documentation/28.SucessRegister.png)
+ 
+Then Click Login ,Goes to login page
+
+![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab3/Documentation/29.LoginScreen.png)
+ 
+Click on fb button
+
+![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab3/Documentation/30.FbLogin.png)
+ 
+
+After Logging with user details ,if they are valid
+
+![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab3/Documentation/32.userdetails.png)
+ 
+
+### References :
+
+www.stack.overflow.com
+
+www.youtube.com
+
+https://developer.twitter.com/content/developer-twitter/en.html
+
+https://developers.facebook.com/
 
 
