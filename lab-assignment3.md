@@ -6,6 +6,12 @@ Sai Srinivas Vidiyala                 **–**   class ID : **29**
 
 ### Video Link : 
 
+**Link1 :** https://youtu.be/9H2jaO2cwCQ
+
+**Link2 :** Android login output 
+
+https://drive.google.com/open?id=1UiUo-MsZzwvaDcYiu1NKu0bjVQcfLb8G
+
 
 ### Introduction :
 
