@@ -76,6 +76,9 @@ By converting the image to bitmap, we are displaying the images from the firebas
 We are giving different layout width and height to display all the images from the firebase in the grid format.
  
 ![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab4/documentation/fectching%20images.PNG)
+
+![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab4/documentation/grid%20layout.jpg)
+
  
 We are fetching the profile pic of the Instagram user using the following API mentioned in the picture.
  
@@ -87,7 +90,7 @@ Following picture shows the UI of Instagram activity.
 
 If the user name entered is incorrect, it shows as the following.
 
-https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab4/documentation/no%20user%20exists.jpg
+![](https://github.com/kiranrao139/web-programming/blob/master/lab%20assignments/lab4/documentation/no%20user%20exists.jpg)
 
 Output of the Instagram activity. It gives the follower count, profile pics and the follower count of the user.
 
