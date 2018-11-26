@@ -71,4 +71,10 @@ If the user name entered is incorrect, it shows as the following.
 Output of the Instagram activity. It gives the follower count, profile pics and the follower count of the user.
  
 
-References :
+### References :
+
+https://db-engines.com/en/system/Firebase+Realtime+Database%3BSQLite
+
+https://stackoverflow.com
+
+https://www.instagram.com/developer/
