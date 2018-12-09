@@ -40,8 +40,6 @@ In this assignment we are adding the calendar view to one of the activity and di
 
 ![](https://github.com/kiranrao139/web-programming/blob/master/mobile%20programming/ICP7/Documentation/Screenshot_20181208-222629_Calendar.jpg)
 
-![](https://github.com/kiranrao139/web-programming/blob/master/mobile%20programming/ICP7/Documentation/7.jpg)
-
 ### 8. Generating signed APK
 
 ![](https://github.com/kiranrao139/web-programming/blob/master/mobile%20programming/ICP7/Documentation/Screenshot%20(10).png)
@@ -58,12 +56,11 @@ In this assignment we are adding the calendar view to one of the activity and di
 
 Finally the APK is generated successfully.
 
-![](https://github.com/kiranrao139/web-programming/blob/master/mobile%20programming/ICP7/Documentation/Screenshot%20(18).png)
+![](https://github.com/kiranrao139/web-programming/blob/master/mobile%20programming/ICP7/Documentation/Screenshot%20(18).PNG)
 
 Here is the generated calenderapp.jks file
 
-![](https://github.com/kiranrao139/web-programming/blob/master/mobile%20programming/ICP7/Documentation/Screenshot%20(19).png)
-
+![](https://github.com/kiranrao139/web-programming/blob/master/mobile%20programming/ICP7/Documentation/Screenshot%20(19).PNG)
 
 
 
